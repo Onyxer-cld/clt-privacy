@@ -23,29 +23,32 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="meta">CLT Workforce Monitor Chrome Extension &nbsp;·&nbsp; Last updated: May 2026</p>
+  <p class="meta">CLT Workforce Monitor Extensions (OPI Beacon &amp; VRI Beacon) &nbsp;·&nbsp; Last updated: June 2026</p>
   <p>
-    CLT Workforce Monitor ("the Extension") is an internal tool operated by
-    Certified Language Techs (CLT). This policy explains what data the Extension
-    collects, how it is used, and how it is protected.
+    The CLT OPI Beacon and CLT VRI Beacon ("the Extensions") are internal tools operated by
+    Certified Language Techs (CLT). This policy explains what data the Extensions
+    collect, how it is used, and how it is protected.
   </p>
+
   <h2>1. What data is collected</h2>
-  <p>The Extension collects the following data while the agent is logged into CXone:</p>
+  <p>The Extensions collect the following data while the agent is logged into their respective interpretation platform:</p>
   <ul>
-    <li>Agent identifier (e.g. CLT037) — read from a machine-level policy set by IT</li>
+    <li>Agent identifier (e.g. CLT037) — entered by the agent in the extension options, or set by IT policy</li>
     <li>Agent availability state (Available, Unavailable, Working, Refused)</li>
-    <li>Current page URL within cxagent.nicecxone.com</li>
+    <li>Current page URL within the active interpretation platform (<code>cxagent.nicecxone.com</code> for OPI, <code>remote-expert.cli-video.com</code> for VRI)</li>
     <li>Timestamp of each state reading</li>
     <li>Whether the agent is currently on a call (talk time flag)</li>
   </ul>
+
   <h2>2. What data is NOT collected</h2>
   <ul>
     <li>Call content, recordings, or transcripts</li>
     <li>Personal communications of any kind</li>
-    <li>Browsing activity outside of cxagent.nicecxone.com</li>
+    <li>Browsing activity outside of the interpretation platform domains listed above</li>
     <li>Passwords, authentication tokens, or credentials</li>
-    <li>Any data from non-CXone tabs or windows</li>
+    <li>Any data from tabs or windows outside the interpretation platform</li>
   </ul>
+
   <h2>3. How data is used</h2>
   <p>
     Collected data is transmitted to CLT's private Supabase database
@@ -53,28 +56,32 @@
     Data is used to calculate paid hours, talk time, and availability metrics
     for scheduling and payroll purposes.
   </p>
+
   <h2>4. Data sharing</h2>
   <p>
     Data is not sold, rented, or shared with any third party. It is accessible
     only to authorized CLT management and operations staff.
   </p>
+
   <h2>5. Data storage</h2>
   <p>
     Collected data is stored in CLT's private Supabase instance, accessible
-    only to authorized CLT staff. The Extension itself does not store any data
-    locally beyond the agent ID provided by machine-level IT policy
-    (chrome.storage.managed).
+    only to authorized CLT staff. The Extensions store the agent ID and
+    user preferences (such as auto-answer delay) locally on the device using
+    <code>chrome.storage.local</code>. No other data is stored locally.
   </p>
+
   <h2>6. Employee notice</h2>
   <p>
-    This Extension is installed on CLT-managed work computers as part of
-    standard workforce management practice. Agents are informed of its use
+    These Extensions are installed on CLT-managed work computers as part of
+    standard workforce management practice. Agents are informed of their use
     through standard onboarding and IT policy communications.
   </p>
+
   <h2>7. Contact</h2>
   <p>
     For questions about this policy, contact the CLT IT department at
-    <a href="mailto:taveraswelnys@gmail.com">taveraswelnys@gmail.com</a>.
+    <a href="mailto:clt_mgmtteam@languagetechs.com">clt_mgmtteam@languagetechs.com</a>.
   </p>
   <hr/>
   <p style="font-size:13px; color:#9ca3af;">
